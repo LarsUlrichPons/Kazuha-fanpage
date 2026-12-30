@@ -1,6 +1,5 @@
-Replace the contents of your `README.md` with this:
 
-```markdown
+
 # KAZUHA — Editorial Fanpage
 
 A minimalist, magazine-style fanpage dedicated to **Nakamura Kazuha** of **LE SSERAFIM**. Built with React, TypeScript, and Tailwind CSS, the site translates a custom Figma editorial layout into a responsive single-page web experience featuring smooth scroll-reveal animations, a custom monogram intro, and interactive Spotify discography links.
@@ -11,7 +10,6 @@ A minimalist, magazine-style fanpage dedicated to **Nakamura Kazuha** of **LE SS
 
 ![Kazuha Fanpage Landing Page](public/images/landing-preview.png)
 
-*(Save a screenshot of your landing page as `landing-preview.png` inside `public/images/` — or update the path above to match your screenshot filename.)*
 
 ---
 
@@ -63,7 +61,6 @@ kazuha-fanpage/
 ├── package.json
 └── vite.config.ts
 
-```
 
 ---
 
@@ -105,13 +102,4 @@ npm run build
 
 This is a non-commercial, fanmade tribute project created for design and development practice. All rights to photos, music, and artist imagery belong to their respective owners (Source Music / HYBE and featured publications).
 
-```
 
-Just drop a screenshot of the landing page into `public/images/landing-preview.png`, swap in your GitHub username in the `clone` URL, and commit it:
-
-```bash
-git add README.md public/images/landing-preview.png
-git commit -m "Update README with project details and landing page preview"
-git push
-
-```
