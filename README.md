@@ -1,75 +1,117 @@
-# React + TypeScript + Vite
+Replace the contents of your `README.md` with this:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+```markdown
+# KAZUHA — Editorial Fanpage
 
-Currently, two official plugins are available:
+A minimalist, magazine-style fanpage dedicated to **Nakamura Kazuha** of **LE SSERAFIM**. Built with React, TypeScript, and Tailwind CSS, the site translates a custom Figma editorial layout into a responsive single-page web experience featuring smooth scroll-reveal animations, a custom monogram intro, and interactive Spotify discography links.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Preview
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+![Kazuha Fanpage Landing Page](public/images/landing-preview.png)
 
-## Expanding the ESLint configuration
+*(Save a screenshot of your landing page as `landing-preview.png` inside `public/images/` — or update the path above to match your screenshot filename.)*
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+---
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Features
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **Full-Viewport Editorial Hero:** Oversized layered serif typography paired with a transparent cutout portrait, ambient radial gradients, and a seamless bottom fade into the Biography section.
+- **Custom Intro & Monogram:** Brief animated splash screen featuring a custom **ZUHA** monogram SVG logo (click anywhere to skip) and matching browser tab favicon.
+- **Biography & Career Timeline:** Alternating editorial layout highlighting Kazuha’s ballet background, LE SSERAFIM debut, and global expansion.
+- **Interactive Discography:** Album cover grid (`FEARLESS`, `ANTIFRAGILE`, `UNFORGIVEN`, `EASY`, `CRAZY`) with direct Spotify links.
+- **Gallery & Updates:** Uniform `4:5` photo grid with subtle hover zooms and a curated news/milestone section.
+- **Scroll-Reveal Animations:** Lightweight `IntersectionObserver` reveals paired with smooth CSS keyframes—no heavy animation libraries required.
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+---
+
+## Tech Stack
+
+| Layer | Technology |
+| :--- | :--- |
+| Framework | React + TypeScript |
+| Build Tool | Vite |
+| Styling | Tailwind CSS v4 |
+| Icons | Lucide React + custom inline SVGs |
+
+---
+
+## Project Structure
+
+```text
+kazuha-fanpage/
+├── public/
+│   └── images/
+│       ├── kazuha.png
+│       ├── kazuha-ballet.jpg
+│       ├── kazuha-ballet-career.jpg
+│       ├── kazuha-debut.jpg
+│       ├── kazuha-now.jpeg
+│       ├── landing-preview.png
+│       └── albums/
+│           ├── fearless.jpeg
+│           ├── antifragile.jpeg
+│           ├── unforgiven.jpeg
+│           ├── easy.jpeg
+│           └── crazy.jpeg
+├── src/
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+└── vite.config.ts
 
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Getting Started
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+1. **Clone the repository:**
+```bash
+git clone [https://github.com/YOUR-USERNAME/kazuha-fanpage.git](https://github.com/YOUR-USERNAME/kazuha-fanpage.git)
+cd kazuha-fanpage
+
+```
+
+
+2. **Install dependencies:**
+```bash
+npm install
+
+```
+
+
+3. **Run the development server:**
+```bash
+npm run dev
+
+```
+
+
+4. **Build for production:**
+```bash
+npm run build
+
+```
+
+
+
+---
+
+## Disclaimer
+
+This is a non-commercial, fanmade tribute project created for design and development practice. All rights to photos, music, and artist imagery belong to their respective owners (Source Music / HYBE and featured publications).
+
+```
+
+Just drop a screenshot of the landing page into `public/images/landing-preview.png`, swap in your GitHub username in the `clone` URL, and commit it:
+
+```bash
+git add README.md public/images/landing-preview.png
+git commit -m "Update README with project details and landing page preview"
+git push
 
 ```
